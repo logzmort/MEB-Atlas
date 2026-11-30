@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="744" height="308" viewBox="0 0 744 308" role="img" aria-labelledby="cap-title cap-description">
+  <title id="cap-title">Material and energy streams in a steam-heated evaporator</title>
+  <desc id="cap-description">The overall control boundary encloses the evaporator process side and a separate steam chest. Salt solution enters the process side and leaves as pure water vapor and concentrated brine. Utility steam enters the steam chest and leaves as condensate. Only heat crosses from the steam chest to the process side.</desc>
+  <rect width="744" height="308" rx="12" fill="#faf9f4"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#193a38">
+    <rect x="187" y="38" width="334" height="250" rx="18" fill="#f4f6ef" stroke="#678479" stroke-width="1.8" stroke-dasharray="7 5"/>
+    <text x="204" y="27" font-size="16" font-weight="700" fill="#45675b">Overall control boundary</text>
+    <rect x="250" y="69" width="204" height="88" rx="10" fill="#e3efe5" stroke="#14635b" stroke-width="2"/>
+    <text x="352" y="106" font-size="20" text-anchor="middle" font-weight="700">Evaporator</text>
+    <text x="352" y="131" font-size="16" text-anchor="middle">Process side</text>
+    <rect x="250" y="231" width="204" height="44" rx="8" fill="#f6e5d6" stroke="#ab562e" stroke-width="2"/>
+    <text x="352" y="260" font-size="19" text-anchor="middle" font-weight="700">Steam chest</text>
+    <g fill="none" stroke="#14635b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M27 116 H247 M238 111 L247 116 L238 121"/>
+      <path d="M455 93 H542 M533 88 L542 93 L533 98"/>
+      <path d="M455 139 H542 M533 134 L542 139 L533 144"/>
+    </g>
+    <g fill="none" stroke="#a64f29" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M27 253 H247 M238 248 L247 253 L238 258"/>
+      <path d="M455 253 H542 M533 248 L542 253 L533 258"/>
+      <path d="M352 229 V162 M347 170 L352 162 L357 170" stroke-dasharray="5 4"/>
+      <path d="M347 170 L352 162 L357 170"/>
+    </g>
+    <text x="24" y="64" font-size="18" font-weight="700">Salt solution</text>
+    <text x="24" y="85" font-size="16">1,000 kg/h · 20 °C</text>
+    <text x="24" y="105" font-size="16">8.00 wt% salt</text>
+    <text x="553" y="87" font-size="18" font-weight="700">Pure water vapor</text>
+    <text x="553" y="108" font-size="16">100 °C</text>
+    <text x="553" y="138" font-size="18" font-weight="700">Brine</text>
+    <text x="553" y="159" font-size="16">20.0 wt% salt · 100 °C</text>
+    <text x="364" y="191" font-size="16" font-weight="700" fill="#914820">Heat transferred</text>
+    <text x="364" y="211" font-size="16" fill="#914820">to the process</text>
+    <text x="24" y="221" font-size="18" font-weight="700">Utility steam</text>
+    <text x="24" y="243" font-size="16">2,100 kJ/kg delivered</text>
+    <text x="553" y="258" font-size="18" font-weight="700">Utility condensate</text>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Elementary Principles of Chemical Processes, 4th edition",
+    "url": "https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=9771&itemId=1118431227",
+    "note": "R. M. Felder, R. W. Rousseau and L. G. Bullard. Use the Wiley companion's contents to locate the corresponding textbook topic. The Atlas uses its own chapter numbers and original examples."
+  },
+  {
+    "title": "LearnChemE · Material and energy balances",
+    "url": "https://learncheme.com/quiz-yourself/meb-modules-by-textbook/",
+    "note": "University of Colorado Boulder. Additional self-study modules on manometry, flowsheets, gas properties, phase equilibria and energy balances. The index follows the third edition."
+  },
+  {
+    "title": "NIST Chemistry WebBook · Fluid properties",
+    "url": "https://webbook.nist.gov/chemistry/fluid/",
+    "note": "Select a fluid, units and reference convention before consulting state or saturation properties."
+  },
+  {
+    "title": "NISTIR 5078 · Water and steam",
+    "url": "https://www.nist.gov/srd/nistir-5078",
+    "note": "Tables 1 and 2 give saturation properties by temperature and pressure. Use Table 3 for compressed water and superheated steam, including the 0.500 MPa interpolation in Chapter 12."
+  },
+  {
+    "title": "NIST Chemistry WebBook · Vapor pressure of water",
+    "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Type=ANTOINE",
+    "note": "An example of Antoine coefficients with their pressure units, temperature units and fitted temperature ranges."
+  },
+  {
+    "title": "OpenStax · Measuring pressure",
+    "url": "https://openstax.org/books/university-physics-volume-1/pages/14-2-measuring-pressure",
+    "note": "Pressure references and worked examples of simple manometry."
+  },
+  {
+    "title": "OpenStax · Enthalpy and Hess’s law",
+    "url": "https://openstax.org/books/chemistry/pages/5-3-enthalpy",
+    "note": "Balanced thermochemical equations, reaction scaling and signs, with carbon monoxide and carbon dioxide as a worked Hess cycle."
+  },
+  {
+    "title": "AIChE · Code of Ethics",
+    "url": "https://www.aiche.org/sites/default/files/docs/pages/aiche_code_of_ethics.pdf",
+    "note": "Professional responsibilities for truthful reporting, public welfare and communicating concerns."
+  }
+]

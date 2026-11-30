@@ -1,0 +1,4 @@
+{
+  "title": "Choose a boundary for the steam-heated evaporator",
+  "caption": "The salt and water balances use the process side. For the process-side energy balance, heat enters from the steam chest. Around the dashed overall boundary, the same heat transfer is internal and the utility steam’s enthalpy drop supplies the process duty. Utility condensate and boiled-off feed water leave through separate streams."
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 546 305" role="img" aria-labelledby="vesselTitle vesselDesc" preserveAspectRatio="xMidYMid meet">
+<title id="vesselTitle">Cutaway drawing of a continuous stirred tank</title><desc id="vesselDesc">A feed pipe leads into an agitated tank. The outlet draws liquid from below the surface.</desc>
+<defs>
+  <linearGradient id="aa-wall" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#549385" stop-opacity=".49"/><stop offset=".29" stop-color="#add0ba" stop-opacity=".25"/><stop offset=".65" stop-color="#8bc2ac" stop-opacity=".09"/><stop offset="1" stop-color="#629a8b" stop-opacity=".39"/></linearGradient>
+  <linearGradient id="aa-liquid" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#de995f" stop-opacity=".54"/><stop offset=".7" stop-color="#c47146" stop-opacity=".18"/><stop offset="1" stop-color="#eba872" stop-opacity=".35"/></linearGradient>
+  <pattern id="aa-hatch" patternUnits="userSpaceOnUse" width="5" height="5"><path d="M-2 5l7-7m-2 7 4-4" stroke="#a7cbba" stroke-width=".65" opacity=".65"/></pattern>
+  <pattern id="aa-dots" width="7" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".72" fill="#f0b17c" opacity=".65"/></pattern>
+  <clipPath id="aa-clip"><path d="M161 100 Q161 128 262 134 Q340 136 357 103 L357 209 C356 232 321 252 263 252 C210 252 161 234 161 210Z"/></clipPath>
+</defs>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#6a9d8d" stroke-width=".85" opacity=".6"><path stroke-dasharray="8 5 2 5" d="M257 10V277m-137-79 275-80M126 125l267 90"/><path d="m145 250 113 33 135-44m-236-5 102 30 127-40" opacity=".65"/></g>
+<g stroke="#a4c5b6" stroke-width="1.65"><path d="M188 218v32l11 4 3-32m-14 28 10 4m120-30v28l9-4 3-29" fill="url(#aa-hatch)"/><path d="M224 238v26l10 3 3-25" fill="#548075"/></g>
+<path d="M163 99v108c0 25 45 45 98 45s96-19 96-45V99" stroke="#d8e5cd" stroke-width="2.2" fill="url(#aa-wall)"/>
+<g clip-path="url(#aa-clip)">
+<path d="M159 155c2 19 45 32 100 32s99-14 101-32v60c-2 23-51 40-99 40-59 0-100-20-102-44z" fill="url(#aa-liquid)"/>
+<path d="M159 155c2 19 45 32 100 32s99-14 101-32v60c-2 23-51 40-99 40-59 0-100-20-102-44z" fill="url(#aa-dots)"/>
+<ellipse cx="259" cy="156" rx="99" ry="31" fill="#e8a073" fill-opacity=".25" stroke="#efb68b" stroke-width="1.3"/>
+<g stroke="#ddab7e" opacity=".65"><path d="M173 153c24-14 49-16 66-13m-46 18c21-5 38-1 53 3m32 7c20 3 42-2 54-7m-30-18c13 0 22 2 31 6"/><path d="M181 172c14 7 34 12 54 12m44-3c13 0 24-2 37-6"/></g>
+<g stroke="#bdd6c2" stroke-width=".75" opacity=".6"><path d="M170 108v118m5-115v121m4-121v121m5-117v122m155-122v116m5-118v118m5-120v117"/><path d="M231 121v113m2-112v111" opacity=".4"/></g>
+<path d="M255 95v107l6 2V94" fill="#6e9183" stroke="#dfe9d1" stroke-width="1.6"/>
+<g stroke="#d3dfc3" stroke-width="1.15" fill="#77a998"><path d="m255 194-39-9-9 7 39 12 15-2z"/><path d="m261 199 29-12 13 5-31 16-12-3z"/><path d="m256 201-18 14 14 4 16-15z"/></g>
+</g>
+<g stroke="#c3d7bd"><path d="M161 99c3-18 44-34 99-34s95 14 97 34c1 18-42 34-97 34s-97-14-99-34z" fill="#4b7c6b" fill-opacity=".64" stroke-width="1.8"/><path d="M164 99c5-14 44-28 96-28s90 13 94 28" stroke-width=".8"/><path d="M161 100v5c1 19 45 33 99 33s97-14 97-33v-5" stroke-width="1.2"/><path d="M162 207c1 25 45 43 99 43s94-17 95-43" stroke-width=".7"/></g>
+<g stroke="#e0e6c9" stroke-width="1.6"><path d="M244 86v10c0 3 8 6 17 6s18-3 18-6V86" fill="#416b5d"/><ellipse cx="261" cy="86" rx="17.5" ry="5.7" fill="#537d68"/><path d="M254 64v20c0 4 13 4 13 0V64" fill="#779b7e"/><path d="m235 43 26-8 22 8v24l-24 8-24-9z" fill="#416b60"/><path d="m235 43 25 9 23-9m-23 9v23m3-21 17-6m-17 10 17-6m-17 10 17-6m-17 10 17-6"/><path d="m238 47 18 6v17l-18-6z" fill="url(#aa-hatch)" stroke-width=".6"/></g>
+<g stroke="#c3d8c2" stroke-width="1.55"><path d="M75 99l81-28c3-1 7-1 11 0l20 7c3 1 5 4 5 8v7c0 4 9 4 9 0V81c0-4-3-8-6-9l-27-10c-4-2-8-2-12 0L75 90z" fill="#507967"/><ellipse cx="75" cy="94.5" rx="3.3" ry="4.8" fill="#abc6ac"/><path d="M180 94c1 3 8 6 16 4s11-5 10-7"/><path d="m107 81 6-.3 1 10-6 1zm3-2 5-.5 2 11-5 2z" fill="url(#aa-hatch)"/></g>
+<g stroke="#c3d8c2" stroke-width="1.65"><path d="M350 207l30 11c4 2 8 2 12 0l63-22v-10l-66 23c-2 1-3 1-5 0l-32-12z" fill="#56816f"/><path d="m352 195 6 2-2 14-5-2z" fill="url(#aa-hatch)"/><path d="m405 205 7-5 10 1-8 6z" fill="#e1aa79"/><path d="M414 201v-11"/><ellipse cx="414" cy="187.5" rx="10" ry="3.4" fill="#648573"/></g>
+<g stroke="#e4ae79" stroke-width="2"><path d="m79 74 35-12m-8-1 8 1-6 6m318 119 33-11m-8-1 8 1-5 6"/></g>
+<g stroke="#a2c7b5" stroke-width="1"><path d="M282 50 L323 26 H383 M356 153 L373 140 H440 M162 212 L140 230 H77"/></g>
+<g fill="#cadec7" font-family="monospace" font-size="11" stroke="none"><text x="387" y="30">Agitator</text><text x="384" y="135">Liquid level</text><text x="62" y="65">Feed</text><text x="435" y="218">Outlet</text><text x="66" y="246">Vessel wall</text></g>
+</g></svg>
